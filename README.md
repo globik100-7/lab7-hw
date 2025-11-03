@@ -12,8 +12,6 @@
 
 4)проверяем является ли число last_count простым
 
-5)
-
 5)конец                    
 
 <h2>Код программы</h2>
@@ -69,8 +67,9 @@ int main()
 }
 <h2>Схема</h2>
 
-
-<img width="576" height="783" alt="image" src="https://github.com/user-attachments/assets/8e30a08a-7302-4685-a995-8c3755c1612e" />
+![14141](https://github.com/user-attachments/assets/35504a3d-2747-4077-8ad5-cef594632ec0)
 
 
 <h2>Консоль</h2>
+
+![photo_2025-11-03_13-33-47](https://github.com/user-attachments/assets/b90de5c6-7645-4632-995a-5bb2660a47d6)
